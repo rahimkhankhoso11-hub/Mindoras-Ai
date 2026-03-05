@@ -1,0 +1,5 @@
+{
+  "name": "Mindoras AI",
+  "description": "Your friendly AI assistant for education, business guidance, and freelancing help.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
